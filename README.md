@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Stylianos Hadjiconstantinou</h1>
-<h3 align="center">🎓 BSc (Hons) Computing Graduate | Software Developer</h3>
+<h3 align="center">🎓 BSc (Hons) Computing Graduate | MSc Cybersecurity Student | Software Developer</h3>
 
 - ⚡ Fun fact **Outside of coding, I enjoy solving Rubik's Cubes, playing the piano 🎹, and exploring ethical hacking and cybersecurity topics.**
 
